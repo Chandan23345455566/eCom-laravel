@@ -12,7 +12,7 @@
           <a class="nav-link active" aria-current="page" href="#">Home</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#">Orders</a>
+          <a class="nav-link" href="/myorder">Orders</a>
         </li>
         <li class="nav-item">
           <a class="nav-link" href="/cartlist">Add To Cart</a>

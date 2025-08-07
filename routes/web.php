@@ -20,3 +20,6 @@ Route::get("search",[ProductController::class,'search'] );
 Route::post("add_to_cart",[ProductController::class,'addToCart'] );
 Route::get("cartlist",[ProductController::class,'cartlist'] );
 Route::get("removecart/{id}",[ProductController::class,'removecart'] );
+Route::get("ordernow",[ProductController::class,'ordernow'] );
+Route::POST("orderplace",[ProductController::class,'orderplace'] );
+Route::get("myorder",[ProductController::class,'myorder'] );

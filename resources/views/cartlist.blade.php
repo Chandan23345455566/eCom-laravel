@@ -4,6 +4,8 @@
 <div class="container custom-product">
     <div class="trending-wrapper text-center">
         <h2>Cart List</h2>
+        <a class="btn btn-success" href="/ordernow">order now</a> <br><br>
+        
 
         <div class="row justify-content-center">
             @foreach ($products as $index => $item)
