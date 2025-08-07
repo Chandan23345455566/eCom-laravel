@@ -15,7 +15,7 @@
           <a class="nav-link" href="#">Orders</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link disabled" aria-disabled="true">Add To Cart</a>
+          <a class="nav-link" href="/cartlist">Add To Cart</a>
         </li>
       </ul>
 
@@ -27,19 +27,18 @@
           <button class="btn btn-outline-success" type="submit">Search</button>
         </form>
 
-        <!-- Dropdown aligned to right -->
+        <!-- Dropdown or Login -->
         @if(Session::has('user'))
-        <div class="dropdown">
-          <a class="btn btn-secondary dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            {{Session::get('user')['name']}}
-          </a>
-          <ul class="dropdown-menu dropdown-menu-end">
-            <li><a class="dropdown-item" href="/logout">Logout</a></li>
-          </ul>
-
-        </div>
+          <div class="dropdown">
+            <a class="btn btn-secondary dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              {{ Session::get('user')['name'] }}
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="/logout">Logout</a></li>
+            </ul>
+          </div>
         @else
-        <li><a href="/login">LOGIN</li>
+          <a class="btn btn-outline-primary" href="/login">Login</a>
         @endif
       </div>
     </div>

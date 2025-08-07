@@ -14,7 +14,10 @@
 <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
 
 </head> 
 <body>
@@ -76,11 +79,10 @@
     {
         height: 400px;
     }
-    .search-box
-    {
-        width: 500px !important;
-    }
-   
+   .search-box {
+  min-width: 200px;
+ }
+
 
 
 .custom-product {
@@ -176,7 +178,26 @@
     right: 0;
     left: auto;
 }
+.custom-login {
+    height: 500px;
+    padding-top: 100px;
+}
+
+.custom-login form {
+    background: #f9f9f9;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
 
 
 </style>
+<script>
+document.querySelector('form').addEventListener('keydown', function(e) {
+    if (e.key === 'Enter') {
+        e.preventDefault(); // Stops form from submitting on Enter
+    }
+});
+</script>
+
 </html>
